@@ -4,7 +4,7 @@ This repository is a record of projects built during hackathons, one folder per 
 
 ## What contributions are welcome
 
-- Reproducibility fixes: making a notebook run on a fresh clone, for example replacing hard-coded absolute data paths with paths relative to the project folder.
+- Reproducibility fixes: anything that stops a notebook running on a fresh clone.
 - Bug reports and fixes where the code does not do what its README says.
 - README corrections: wrong file names, missing run steps, broken links.
 
@@ -25,11 +25,17 @@ git lfs pull     # the dataset zip in MotorQ_DS/Datasets/ is stored with Git LFS
 pip install pandas numpy matplotlib seaborn scipy scikit-learn tensorflow jupyter
 ```
 
-The full telemetry file (`telemetry_data.csv`, about 210 MB) is only inside `MotorQ_DS/Datasets/Motorq Data Science Assignment - 2025.zip`. Unzip it locally. The other input files are also in `MotorQ_DS/Datasets/`.
+The full telemetry file (`telemetry_data.csv`, about 210 MB) is only inside `MotorQ_DS/Datasets/Motorq Data Science Assignment - 2025.zip`. Unzip it in place:
+
+```bash
+cd MotorQ_DS/Datasets && unzip "Motorq Data Science Assignment - 2025.zip"
+```
+
+That creates `Motorq Data Science Assignment - 2024/` with all four input files, which is where the notebook reads them from. The folder is gitignored.
 
 ## Checking a change
 
-There are no automated tests. To check a change, re-run the notebook (`MotorQ_DS/MOTORQ_DS_PUSHKAL.ipynb`) top to bottom with a fresh kernel. At the moment the data-loading cells point to absolute paths on the owner's machine; until that is fixed, point them at your unzipped copy and do not commit that edit unless it is the fix itself.
+There are no automated tests. To check a change, re-run the notebook (`MotorQ_DS/MOTORQ_DS_PUSHKAL.ipynb`) top to bottom with a fresh kernel. Run it from inside `MotorQ_DS/` so the relative data paths resolve.
 
 The notebook writes its output CSVs (`IgnitionEvents.csv`, `ChargingStatusEvents.csv`, `charging_sessions_smoothed.csv` and others) into the working directory. If your change is not meant to change results, confirm these match the committed versions.
 

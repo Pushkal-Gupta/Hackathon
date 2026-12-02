@@ -1,0 +1,5 @@
+# unzipped MotorQ dataset (the zip itself is committed via Git LFS)
+MotorQ_DS/Datasets/Motorq Data Science Assignment - 2024/
+__MACOSX/
+.ipynb_checkpoints/
+.DS_Store

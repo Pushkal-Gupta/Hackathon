@@ -56,8 +56,9 @@ This project processes vehicle telematics data to extract ignition and charging 
 - Handle unmapped vehicles by imputing PNIDs or flagging for manual review.
 
 ## Execution
-Run the script with:
+Unzip the dataset, then run the notebook from inside `MotorQ_DS/`:
 ```bash
-python vehicle_telematics_analysis.py
+cd MotorQ_DS/Datasets && unzip "Motorq Data Science Assignment - 2025.zip" && cd ..
+jupyter notebook MOTORQ_DS_PUSHKAL.ipynb   # Run All
 ```
 Outputs: `IgnitionEvents.csv`, `ChargingStatusEvents.csv`, `charging_sessions_smoothed.csv`.

@@ -15,7 +15,7 @@ pip install pandas numpy matplotlib seaborn scipy scikit-learn tensorflow jupyte
 
 ## Commands
 
-No tests, linter or build. The only check is re-running `MotorQ_DS/MOTORQ_DS_PUSHKAL.ipynb` top to bottom with a fresh kernel. Note: `MotorQ_DS/README.markdown` says `python vehicle_telematics_analysis.py`, but that script does not exist; the notebook is the implementation.
+No tests, linter or build. The only check is re-running `MotorQ_DS/MOTORQ_DS_PUSHKAL.ipynb` top to bottom with a fresh kernel. The notebook is the implementation; there is no standalone script.
 
 ## Layout
 
@@ -31,7 +31,7 @@ No tests, linter or build. The only check is re-running `MotorQ_DS/MOTORQ_DS_PUS
 
 - Python with pandas/numpy; timestamps normalized to UTC; source priority SYN > TRG > TLM for ignition events (see the project README).
 - Notebooks are committed with outputs.
-- Data-loading cells currently use absolute paths on the owner's machine (`/Users/...`). Output CSVs are written to the working directory.
+- Run from inside `MotorQ_DS/`. Data loads from `Datasets/Motorq Data Science Assignment - 2024/`, which unzipping the dataset creates (gitignored). Output CSVs are written to the working directory.
 
 ## Rules / don't
 
